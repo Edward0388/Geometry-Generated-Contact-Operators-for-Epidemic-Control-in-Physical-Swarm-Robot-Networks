@@ -12,7 +12,7 @@ The two reference conditions are no infection and no intervention. The six inter
 
 ## Finding a video
 
-Open [Releases](https://github.com/Edward0388/TNSE-Physical-Experiments/releases) and expand **Assets** to download individual MP4 files. Filenames identify the layout, condition and run number within that condition.
+Open [Releases](https://github.com/Edward0388/Geometry-Generated-Contact-Operators-for-Epidemic-Control-in-Physical-Swarm-Robot-Networks/releases) and expand **Assets** to download individual MP4 files. Filenames identify the layout, condition and run number within that condition.
 
 For example, `A_Dual_Branch_State_Coupled_Ranking_Run_02.mp4` contains the patrol shown in the lower panels of Fig. P1 in the physical experiment supplement and in Fig. 10 of the paper. The corresponding patrol times are 48 s and 70 s.
 
